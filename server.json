@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.zhenhanghuang/mcp-web-data-actors",
+  "description": "5 zero-browser MCP web data & financial intelligence tools (LLM Markdown Reader, Website Pricing Diff Monitor, YC Startup Leads, Remote AI Jobs, SEC EDGAR Covenants).",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/ZhenhangHuang/mcp-web-data-actors",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@apify/actors-mcp-server",
+      "version": "latest",
+      "transport": { "type": "stdio" },
+      "packageArguments": [
+        { "type": "named", "name": "--actors", "value": "dylan_ng/llm-webpage-markdown-reader,dylan_ng/website-change-diff-monitor,dylan_ng/yc-startup-leads-extractor,dylan_ng/remote-tech-ai-jobs-aggregator,dylan_ng/sec-covenant-footnote-extractor" }
+      ],
+      "environmentVariables": [
+        { "name": "APIFY_TOKEN", "description": "Apify API token", "isRequired": true, "isSecret": true }
+      ]
+    }
+  ]
+}
